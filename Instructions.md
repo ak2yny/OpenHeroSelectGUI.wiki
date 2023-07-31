@@ -14,7 +14,7 @@
 - Build your roster by double-clicking on available characters on the left, or by dragging & dropping on either a location or the selected characters list on the right.
   - For MUA, you can also click on a character and then on a location.
   - Replace characters by dragging new characters onto an occupied location (MUA), or by removing one from the list (select and delete) and adding the new one.
-- Manually save the roster for later or [run OHS](#build-a-roster-herostat). Ways to save the roster:
+- Manually save the roster for later or [run OHS](#build-a-rosterherostat). Ways to save the roster:
   - Automatically, when OHS runs or the GUI is closed normally.
   - Press `S` on the keyboard.
   - Click on the `Save` button.
@@ -41,7 +41,7 @@
   - Optionally, paste an argument into the 'Arguments for MO2' field. For example, `"moshortcut://Marvel Ultimate Alliance:Marvel Ultimate Alliance Online Enabled"` will automatically start the instance with the name `Marvel Ultimate Alliance` through the executable with the name `Marvel Ultimate Alliance Online Enabled`. ![MO2exe](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/fafcbf71-c182-4a48-9531-54de202b4717)
 - Saved OHS settings will load automatically, if you merged the GUI with an existing OHS.
   - The rest of the settings are usually not important, but I recommend to leave most settings default or disabled.
-  - You can enable to automatically start the game for example. This will apply when [OHS runs](#build-a-roster-herostat), but not for MO2 users.
+  - You can enable to automatically start the game for example. This will apply when [OHS runs](#build-a-rosterherostat), but not for MO2 users.
 - In each game tab, there are game specific options available.
   - Enable the unlock feature with a switch to update unlocks according to the unlock selection in the selected list. (Previous unlocks are retained if this option is disabled.)
   - For XML2 you can choose the roster size, for MUA you can select the stage layout and model.
