@@ -1,13 +1,3 @@
-A [Graphical User Interface](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI for short) to control the features of [OpenHeroSelect](https://github.com/TheRealPSV/OpenHeroSelect) (OHS for short).
-
-## Table of Contents:
-* [Installation](#installation)
-* [Create a Roster](#create-a-roster)
-* [Build a Roster/Herostat](#build-a-roster-herostat)
-* [Options](#options)
-* [Backups](#backups)
-<br/><br/>
-
 ## Installation
 - The goal is to have a single [exe](https://en.wikipedia.org/wiki/.exe) (optionally with a few folders and DLLs) which are added to the OHS folder. Unfortunately, building a [Windows App SDK project (unpackaged)](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/deploy-unpackaged-apps) does not seem to support that. As a result, we have 170+ files and folders next to the main .exe, which make finding the correct .exe difficult for normal users. Because OHS as well as my idea for the GUI are based on a portable [extract and run](https://www.quora.com/Whats-the-difference-between-installing-something-and-just-extracting-and-running-something) basis, a packaged version with automatic installation is not an option (yet). OHS and the GUI are configured in such a way that there are no files left in the system, except the ones that the user manually sets.
 - To install, [extract](https://youtu.be/8D4OgOeE1Kc?t=99) the OHSGUI[version].[7z](https://en.wikipedia.org/wiki/7z) archive and copy the extracted files to the OHS folder or copy the .7z and extract it in the OHS folder or [extract it directly to the OHS folder](https://youtu.be/Gm1-EDnVydY?t=120). The GUI can also be used without OHS, but in order to be able to run OHS, it must be in the OHS folder. The [latest version](https://github.com/TheRealPSV/OpenHeroSelect/releases/latest) is required. Existing settings are recognized.
