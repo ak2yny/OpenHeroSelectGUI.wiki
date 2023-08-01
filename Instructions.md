@@ -19,6 +19,10 @@
   - Place it in the herostatFolder (by default `mua/xml` for MUA). Rename the herostat. All files in this folder and its sub-folders will be available in the program.
   - Use the reload button to update the available characters when OpenHeroSelect GUI is running.
   - Alternatively, drag & drop a herostat on the available characters list (tree view) or use the browse button above the list.
+  - In file explorer, you can place herostats in sub-folders. 
+ Examples:
+    - Creating `xml/Ant-Man.txt` will make `Ant-Man` available without tree-structure.
+    - Creating `xml/MCU/Ant-Man.txt` will make `Ant-Man` available with a tree-structure, in the `MCU` sub-menu.
 
 ## Create a Roster
 - Navigate to the MUA or XML2 tab.
