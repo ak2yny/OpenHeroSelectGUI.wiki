@@ -1,5 +1,5 @@
 ## Installation
-- [Download](https://github.com/ak2yny/OpenHeroSelectGUI/releases/latest/N/A) the GUI. Downloads are currently found on MarvelMods' Discord server only, because of the issue mentioned above.
+- [Download](https://github.com/ak2yny/OpenHeroSelectGUI/releases/latest) the [GUI](https://github.com/ak2yny/OpenHeroSelectGUI/wiki).
 - To install, [run self extracting archive](https://youtu.be/JJwv1tZPaWY?t=120) OHSGUI[version].exe and enter/paste or browse for the path to the [OHS](https://github.com/ak2yny/OpenHeroSelectGUI/wiki) folder.
   - Advanced users can alternatively use [7-zip](https://en.wikipedia.org/wiki/7z) to open the .exe, extract it and copy the extracted files to the OHS folder or copy the .7z and extract it in the OHS folder or [extract it directly](https://youtu.be/Gm1-EDnVydY?t=120) [to the OHS folder](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/16b76474-ed2b-4b9a-acde-5adcf8e2f9ef). The GUI can also be used without OHS, but in order to be able to run OHS, it must be in the OHS folder.
   - The [latest version](https://github.com/TheRealPSV/OpenHeroSelect/releases/latest) is required. Existing settings are recognized.
