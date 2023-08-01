@@ -13,7 +13,7 @@
     ![OpenHeroSelectGUI - Shortcut Properties 2023-08-01 4_38_19 PM](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/a6b75c78-146b-4aa0-8e92-9ec86f77204d)
 
 ## Add characters
-- Installing character mods to the game files or in Mod Organizer 2.
+- Install character mods to the game files or in Mod Organizer 2.
 - In the character mod's archive, find the herostat.txt. The name can vary. The file is usually in the archive's main folder or data folder. Check the mod archive's readme, if you can't find it.
 - Add the herostat.txt to OHS:
   - Place it in the herostatFolder (by default `mua/xml` for MUA). Rename the herostat. All files in this folder and its sub-folders will be available in the program.
