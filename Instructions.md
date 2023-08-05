@@ -12,25 +12,31 @@
 
     ![OpenHeroSelectGUI - Shortcut Properties 2023-08-01 4_38_19 PM](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/a6b75c78-146b-4aa0-8e92-9ec86f77204d)
 
+
+***
+
+
 ## Add characters
 - Install character mods to the game files or in Mod Organizer 2.
 - In the character mod's archive, find the herostat.txt. The name can vary. The file is usually in the archive's main folder or data folder. Check the mod archive's readme, if you can't find it.
 - Add the herostat.txt to OHS:
   - Place it in the herostatFolder (by default `mua/xml` for MUA). Rename the herostat. All files in this folder and its sub-folders will be available in the program.
   - Use the reload button to update the available characters when OpenHeroSelect GUI is running.
-  - Alternatively, drag & drop a herostat on the available characters list (tree view) or use the browse button above the list.
+  - Alternatively, drag & drop a herostat on the available characters list on the left (tree view) or use the browse button `...` above the list.
   - In file explorer, you can place herostats in sub-folders. 
  Examples:
     - Creating `xml/Ant-Man.txt` will make `Ant-Man` available without tree-structure.
     - Creating `xml/MCU/Ant-Man.txt` will make `Ant-Man` available with a tree-structure, in the `MCU` sub-menu.
+  - If you merged the GUI with the existing OHS you will already have all your previously added characters available.
+
+
+***
+
 
 ## Create a Roster
 - Navigate to the MUA or XML2 tab.
-- Add new characters by dropping their herostat on the available list on the left or by using the browse button `...`.
-  - Alternatively, you can also add herostats to the game's xml folder like you do with OHS (`mua/xml` for MUA).
-  - If you merged the GUI with the existing OHS you will already have all your previously added characters available.
 - Build your roster by double-clicking on available characters on the left, or by dragging & dropping on either a location or the selected characters list on the right.
-  - For MUA, you can also click on a character and then on a location.
+  - In the MUA tab, you can also click on a character and then on a location.
   - Replace characters by dragging new characters onto an occupied location (MUA), or by removing one from the list (select and delete) and adding the new one.
 - Manually save the roster for later or [run OHS](#build-a-rosterherostat). Ways to save the roster:
   - Automatically, when OHS runs or the GUI is closed normally.
@@ -38,11 +44,19 @@
   - Click on the `Save` button.
   - Click on the `Save as...` button or press `Ctrl` + `S` to save the roster with a custom name. (Note: This roster must be saved and restored through an .ini file, the location doesn't matter).
 
+
+***
+
+
 ## Build a Roster/Herostat
 - If you start the GUI for the first time and if the OHS settings are missing, you have to define the game's folder in the [settings tab](#options).
 - Click on `Run OHS` (or press Ctrl + R) to let OHS do its magic.
 - If there was an error, the GUI will open explorer and select the error.log.
   - If you don't know how to handle the error yourself, upload the .log to [MarvelMods on Discord](https://discord.com/channels/449510825385000960/449515176312569856).
+
+
+***
+
 
 ## Options
 - If you start the GUI for the first time, you have to define the game's folder in the settings tab (gear icon on the bottom left).
@@ -67,6 +81,10 @@
   - For MUA you can also select how to handle the effects. If you care about the background in the `F12` menu, you may want to enable this option. This will only enable the first two effects, because hidable effects are limited.
   - Load default characters or a random roster by clicking on the arrow next to the `Load ...` button underneath the selected list.
   - Here you can also find a button to run the game through the UI (user interface). This button works regardless whether you are an MO2 user or not, as long as the settings are correct.
+
+
+***
+
 
 ## Backups
 - The GUI will automatically save the selected characters and will continue with the same roster when launched next time.
