@@ -106,7 +106,8 @@
 ## Backups
 - The GUI will automatically save the selected characters and will continue with the same roster when launched next time.
 - To backup rosters externally, just copy the complete mua or xml2 folder.
-  - If you manually save rosters with custom names, you may want to save them in the mua or xml2 folder, so that they are included in a backup. The roster files (.cfg) are always saved in the mua/xml2 (rosters) folder, even if the save location was chosen elsewhere.
+  - If you manually save rosters with custom names, you may want to save them in the mua or xml2 folder, so that they are included in a backup. The roster files (.cfg) are always saved in the mua/rosters or xml2/rosters folder, even if the save location was chosen elsewhere.
 - To restore a saved roster manually:
-  - Use the `Load Settings` button an browse for an .ini file that was saved with OHS.
+  - Use the `Load Settings` button an browse for an .ini file that was saved with OHS or the GUI.
   - Alternatively, load roster .cfg files directly through the `Load ...` button underneath the selected list.
+  - To restore a backup from the xml2 or mua folder, copy the folder back to the OHS folder. Replace existing files.
