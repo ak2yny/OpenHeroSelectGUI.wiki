@@ -13,6 +13,10 @@
 
     ![OpenHeroSelectGUI - Shortcut Properties 2023-08-01 4_38_19 PM](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/a6b75c78-146b-4aa0-8e92-9ec86f77204d)
 
+- Optionally, [add additional stage models](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/How%20to%20install.txt) for MUA:
+  - [Nuhverah's stages](https://marvelmods.com/forum/index.php/topic,11177) come ready for the GUI (just copy to the stages folder as instructed in the instructions text file) - [link 2023](https://www.mediafire.com/file/vtmd3961otytkwx/50R+Custom+Stages+by+nuhverah.rar/file)
+  - [Outsider's](https://marvelmods.com/forum/index.php/topic,11035) and [Emanuel(MUAXP)'s](https://marvelmods.com/forum/index.php/topic,11317) stage details are included, but not the models, to save space. Extract the stage models in folders to the `[OHSGUI]/stages/.models` folder and use [TeamStageCollection2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/TeamStageCollection2OHSGUI.bat) or [SuperTeamStageMarvelMods2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/SuperTeamStageMarvelMods2OHSGUI.bat) respectively to automatically sort the files for the GUI.
+
 
 ***
 
