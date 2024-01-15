@@ -1,7 +1,9 @@
 ## Installation
 - [Download](https://github.com/ak2yny/OpenHeroSelectGUI/releases/latest) the [GUI](https://github.com/ak2yny/OpenHeroSelectGUI/wiki).
 - To install, [run self extracting archive](https://youtu.be/JJwv1tZPaWY?t=120) OHSGUI-[version].exe and enter/paste or browse for the path to the [OHS](https://github.com/ak2yny/OpenHeroSelectGUI/wiki) folder.
-  - First [Install OHS](https://youtu.be/WCxbEQo3Zhg?t=138) if it isn't already. The OHS folder should look like [this](https://youtu.be/hQC6pPIUAqg?t=186) (help_files folder, error.log, LICENCE.txt, Source Code.txt and xml2json.exe are not required).
+  - First [Install OHS](https://youtu.be/WCxbEQo3Zhg?t=138) if it isn't already. The OHS folder should look like 
+[this](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/eacb0ee9-09dd-486e-ab76-5492d4080e29) (only OpenHeroSelect.exe and json2xmlb.exe are required, everything else is optional, incl. help_files folder, error.log, LICENCE.txt and Source Code.txt).
+  - OHS and the GUI are portable, which means that they can be moved (in their _entirety_) to a different location at any time. However, **_portable programs cannot be used from locations that are synchronized with OneDrive_**.
   - Advanced users can alternatively use [7-zip](https://en.wikipedia.org/wiki/7z) to open OHSGUI-[version].exe, extract it and copy the extracted files to the OHS folder or copy the .exe and extract it in the OHS folder or [extract it directly](https://youtu.be/Gm1-EDnVydY?t=120) [to the OHS folder](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/16b76474-ed2b-4b9a-acde-5adcf8e2f9ef). The GUI can also be used without OHS, but in order to be able to run OHS, it must be in the OHS folder.
   - The [latest version](https://github.com/TheRealPSV/OpenHeroSelect/releases/latest) is required. Existing settings are recognized.
 - In this OHS folder, find OpenHeroSelectGUI with the [white S.H.I.E.L.D. icon](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/cs_source/Assets/SHIELD_Logo_GUI.png) and run it.
