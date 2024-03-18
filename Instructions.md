@@ -16,8 +16,8 @@
     ![OpenHeroSelectGUI - Shortcut Properties 2023-08-01 4_38_19 PM](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/a6b75c78-146b-4aa0-8e92-9ec86f77204d)
 
 - Optionally, [add additional stage models](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/How%20to%20install.txt) for MUA:
-  - [Nuhverah's stages](https://marvelmods.com/forum/index.php/topic,11177) come ready for the GUI (just copy to the stages folder as instructed in the instructions text file) - [link 2023](https://www.mediafire.com/file/vtmd3961otytkwx/50R+Custom+Stages+by+nuhverah.rar/file)
-  - [Outsider's](https://marvelmods.com/forum/index.php/topic,11035) and [Emanuel(MUAXP)'s](https://marvelmods.com/forum/index.php/topic,11317) stage details are included, but not the models, to save space. Extract the stage models in folders to the `[OHSGUI]/stages/.models` folder and use [TeamStageCollection2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/TeamStageCollection2OHSGUI.bat) or [SuperTeamStageMarvelMods2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/SuperTeamStageMarvelMods2OHSGUI.bat) respectively to automatically sort the files for the GUI.
+  - [Nuhverah's stages](https://marvelmods.com/forum/index.php?topic=11177) come ready for the GUI (just copy to the stages folder as instructed in the instructions text file) - [link 2023](https://www.mediafire.com/file/vtmd3961otytkwx/50R+Custom+Stages+by+nuhverah.rar/file)
+  - [Outsider's](https://marvelmods.com/forum/index.php?topic=11035) and [Emanuel(MUAXP)'s](https://marvelmods.com/forum/index.php?topic=11317) stage details are included, but not the models, to save space. Extract the stage models in folders to the `[OHSGUI]/stages/.models` folder and use [TeamStageCollection2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/TeamStageCollection2OHSGUI.bat) or [SuperTeamStageMarvelMods2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/SuperTeamStageMarvelMods2OHSGUI.bat) respectively to automatically sort the files for the GUI.
 
 
 ***
@@ -91,9 +91,10 @@
     - The folder is the same as above, but you don't select the .exe, but the installation folder directly.
     - [MO2](https://www.modorganizer.org/) users will need to use this field and select an MO2 mod folder. Make sure that the selected folder has a data folder in it.
     - This field is filled automatically, if you merged the GUI with an existing OHS.
+  - <img src="https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/78eaf753-8067-4fb8-95fe-6d47b904d154" alt="OHSGUI-SCAC-Options1" width="600">
 - MO2 users can optionally, use the browse button `...` next to the 'Game Installation Path' field, to select the .exe in a different location.
   - This can be the MO2 .exe.
-  - Optionally, paste an argument into the 'Arguments for MO2' field. For example, `"moshortcut://Marvel Ultimate Alliance:Marvel Ultimate Alliance Online Enabled"` will automatically start the instance with the name `Marvel Ultimate Alliance` through the executable with the name `Marvel Ultimate Alliance Online Enabled`. ![MO2exe](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/fafcbf71-c182-4a48-9531-54de202b4717)
+  - Optionally, paste an argument into the 'Arguments for MO2' field (expand by clicking on the 'Game Installation Path' card). For example, `"moshortcut://Marvel Ultimate Alliance:Marvel Ultimate Alliance Online Enabled"` will automatically start the instance with the name `Marvel Ultimate Alliance` through the executable with the name `Marvel Ultimate Alliance Online Enabled`. ![MO2exe](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/fafcbf71-c182-4a48-9531-54de202b4717)
 - Saved OHS settings will load automatically, if you merged the GUI with an existing OHS.
   - The rest of the settings are usually not important, but I recommend to leave most settings default or disabled.
   - You can enable to automatically start the game for example. This will apply when [OHS runs](#build-a-rosterherostat), but not for MO2 users.
@@ -117,3 +118,87 @@
   - Use the `Load Settings` button an browse for an .ini file that was saved with OHS or the GUI.
   - Alternatively, load roster .cfg files directly through the `Load ...` button underneath the selected list.
   - To restore a backup from the xml2 or mua folder, copy the folder back to the OHS folder. Replace existing files.
+
+
+***
+
+
+## Skin Editor & Installer
+- Underneath the MUA and XML2 tabs (left page/tab selection pane), there is a 'Herostat Skin Editor' tab.
+- This is a limited herostat editor, which lets you modify the [skin information](https://marvelmods.com/forum/index.php?msg=201703) of a character, with nearly no chance for errors, even if you don't know anything about modding.
+- The skin editor has the same **_available characters_** list as the other tabs.
+- To edit & install a skin:
+  - If it's not already filled, browse for a ['Game or Mod Path'](#options).
+  1. Select a character from the available characters list. This will show the skin information for this character.
+     - Change the skin details here, for example the skin name in the big fields.
+     - To remove a skin, click on the 'Delete' button or press the `Del` key. Warning: Steps can't be undone.
+     - To add a skin, click on the ` + ` button on the bottom. If there's no ` + `, this means that no more skins can be added.
+     - The skin order can be changed by dragging and dropping skins (click outside of the text fields).
+     - Changes aren't saved until the `Save` button's pressed.
+     - To restore the last saved skin details, select a different character from the available characters list, then select the same (previous) character again.
+  2. Select a skin from the skin list. This will show the 'Skin Installer'.
+     - This must be done by clicking outside of the text fields, but **not** on the 'Delete' button.
+     - It's best to click on the character number on the left of skin details (this is save, even though a 'Delete' tool tip may pop up).
+  3. Click on the first browse button `...` to browse for a skin file.
+     - This file will automatically be renamed and copied to the correct location.
+     - Additionally, the skin installer will try to search and clone a package if necessary. MO2 users might not have access to packages and an information about potentially missing packages might show.
+     - It's highly recommended to not change or add skin numbers. Instead, change skin names and the order only. This will replace skins on installation, which is the preferred method.
+       - Skins installed with this method (replace) won't have issues with packages. A potential packages message can be ignored.
+       - On the other hand, skins that were added or had their numbers changed, might cause issues in game, if a packages message appears.
+       - Additionally, skins with added numbers might conflict with other characters that share their character number, or with skins that other characters use to shape-shift.
+     - Skins will automatically be hex-edited.
+     - If a working Alchemy 5 installation's found, the skin installer will attempt to fix the skin for the platform, which can be selected in the drop-down box.
+     - After installation, an information box will show and mark problematic properties in red for the platform (MUA PC skins only show a red info if the skin isn't hex-edited).
+     - When installing a skin, hud heads that are named identically to the skin will be automatically installed as well. For example: if the skin 'Hyperion_MFF.igb' is installed and the file 'hud_head_Hyperion_MFF.igb' exists in the same folder, it's automatically installed.
+- <img src="https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/f19e7719-7813-4773-8168-5a97cf82bf65" alt="OHSGUI-SCAC-SkinInstaller1" width="600">
+- To install hud heads:
+  - Repeat the steps to install a skin, but press on the browse button `...` right of the button for skins.
+  - Usually, you press this button, right after installing a skin (steps i. and ii. are not necessary).
+- To install mannequins (selection portraits in XML2):
+  1. Select a character to show the skin information.
+  2. Select any skin to show the 'Skin Installer'.
+  3. Click on the browse button `...` next to 'Install select item ...'.
+  - A skin may be selected already, in which case steps i. and ii. can be skipped.
+- To install swap skins for shapeshifters:
+  - Repeat the steps to install a skin, but press on the browse button `...` next to 'Install swap skin'.
+  - Usually, you press this button, right after installing a skin (steps i. and ii. are not necessary).
+  - For Emma Frost's Diamond Form, click on the button with her icon. A tool tip shows which skin number it will be installed to. Attention: if a normal (non-diamond) skin isn't numbered correctly (using a Diamond Form number), the skin won't be installed.
+  - For Human Torch's Flame On skins, click on the button with his icon. A tool tip shows which skin number it will be installed to. Attention: the number is just the skin number plus 10, which might conflict with another skin.
+  - For other shapeshifter skins, click on the browse button `...` and enter a number for the target skin. Then, click 'OK' and browse for a skin. Note: Only skins with the character number can be installed this way. Other skins (e.g. NPC skins) have to be installed manually.
+- <img src="https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/899417cd-8c73-4af1-9208-c27c1ca80566" alt="OHSGUI-SCAC-SkinInstaller2" width="600">
+
+
+***
+
+
+## Herostat Splitter
+- The 'Herostat Splitter' is on the right in the 'Herostat Skin Editor' tab.
+- Use it to browse for a compiled (.engb) or decompiled (.xml) herostat and have it split into individual herostats for OHS.
+- To do so:
+  1. Click on `Load Herostat...`.
+  2. Browse for a herostat file (.engb or decompiled as .xml/.txt) and click 'Open'.
+- The splitter automatically creates a new folder with the split herostats and names the herostats if possible. It also automatically creates a roster and menulocation file. The names are given using the current date and time.
+- By default, the herostats are added to the [herostats folder](#the-ui-user-interface) (xml).
+  - Optionally, the output folder can be chosen with the browse button `...`.
+  - The reset button sets the output folder back to the herostats folder (xml). Initially, and if the field is empty, this also defaults to the herostats folder.
+- Split herostats are now available in the **_available characters_** list.
+- This allows editing and installing skins through the GUI. To build the roster back to the .engb, the roster must be selected from the .cfg file (named after the date and time of splitting).
+- Files (herostats, roster, menulocations) can be manually renamed in Explorer.
+
+
+***
+
+
+## Team Bonus Editor
+- Underneath the 'Herostat Skin Editor' tab (left page/tab selection pane), there is a 'Team Bonus Editor' tab.
+- This is a full team bonus file editor, which lets us change the team bonus names and bonuses and change members.
+- The editor functions similar to the [skin editor](), which is why this section is currently incomplete.
+- To remove a team member, press `Del` while it's selected.
+- To add a team member, drag and drop it from the **_selected characters_** list. A bonus must be selected first.
+  - Only characters from the current roster can be added.
+  - Previously added characters remain
+- Team bonus limits are automatically controlled by the editor.
+- A skin filter can be added. Note: MUA filters allow any number. If this number is not in the character's current herostat, the bonus won't apply (for this character).
+- The team bonus settings are automatically saved when switching the tab, running OHS or closing the GUI.
+- Team bonuses are automatically copied to the game files when [OHS runs](#build-a-rosterherostat).
+
