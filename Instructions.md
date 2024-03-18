@@ -192,7 +192,7 @@
 ## Team Bonus Editor
 - Underneath the 'Herostat Skin Editor' tab (left page/tab selection pane), there is a 'Team Bonus Editor' tab.
 - This is a full team bonus file editor, which lets us change the team bonus names and bonuses and change members.
-- The editor functions similar to the [skin editor](), which is why this section is currently incomplete.
+- The editor functions similar to the [skin editor](#skin-editor--installer), which is why this section is currently incomplete.
 - To remove a team member, press `Del` while it's selected.
 - To add a team member, drag and drop it from the **_selected characters_** list. A bonus must be selected first.
   - Only characters from the current roster can be added.
