@@ -8,7 +8,7 @@
   - The [latest version](https://github.com/TheRealPSV/OpenHeroSelect/releases/latest) is required. Existing settings are recognized.
 - In this OHS folder, find OpenHeroSelectGUI with the [white S.H.I.E.L.D. icon](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/cs_source/Assets/SHIELD_Logo_GUI.png) and run it.
 - Optionally, [make a shortcut](https://youtu.be/wYHn-Uf9HWQ?t=177) of OpenHeroSelectGUI.exe in the location of your choice (e.g. [Desktop](https://youtu.be/vh_sQAhG0Lk?t=67)).
-  - For non-Desktop shortcuts, shift + right-click on the .exe and select `Create shortcut`. The shortcut can then be moved anywhere (taskbar, start-menu, etc.).
+  - For non-Desktop shortcuts, shift + right-click on the .exe and select 'Create shortcut'. The shortcut can then be moved anywhere (taskbar, start-menu, etc.).
   - The .exe can also simply be dragged & dropped to these locations (a link symbol will confirm that a link will be created - if the link symbol doesn't appear, hold shift + ctrl while dragging the file).
   - Important: Make sure to use OpenHeroSelectGUI.exe for shortcuts. The self extracting archive automatically creates a link in the OHS' main folder, but it can't be used for shortcuts.
   - Equally important: By default, the GUI is in the OHSGUI subfolder, but requires access to the main OHS folder. To apply this to the shortcut, define the start in field to point to the OHS' main folder:
@@ -73,7 +73,7 @@
 
 ## Build a Roster/Herostat
 - If you start the GUI for the first time and if the OHS settings are missing, you have to define the game's folder in the [settings tab](#options).
-- Click on `Run OHS` (or press Ctrl + R) to let OHS do its magic.
+- Click on `Run OHS` (or press `Ctrl` + `R`) to let OHS do its magic.
 - If there was an error, the GUI will open explorer and select the error.log.
   - If you don't know how to handle the error yourself, upload the .log to [MarvelMods on Discord](https://discord.com/channels/449510825385000960/449515176312569856).
 
@@ -199,6 +199,6 @@
   - Previously added characters remain
 - Team bonus limits are automatically controlled by the editor.
 - A skin filter can be added. Note: MUA filters allow any number. If this number is not in the character's current herostat, the bonus won't apply (for this character).
-- The team bonus settings are automatically saved when switching the tab, running OHS or closing the GUI.
+- The team bonus settings are automatically saved when running OHS or closing the GUI. They are manually saved together with saving settings/rosters (shortcuts `S` or `Ctrl` + `S`).
 - Team bonuses are automatically copied to the game files when [OHS runs](#build-a-rosterherostat).
 
