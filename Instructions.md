@@ -162,7 +162,7 @@
 - To install swap skins for shapeshifters:
   - Repeat the steps to install a skin, but press on the browse button `...` next to 'Install swap skin'.
   - Usually, you press this button, right after installing a skin (steps i. and ii. are not necessary).
-  - For Emma Frost's Diamond Form, click on the button with her icon. A tool tip shows which skin number it will be installed to. Attention: if a normal (non-diamond) skin isn't numbered correctly (using a Diamond Form number), the skin won't be installed.
+  - For Emma Frost's Diamond Form, click on the button with her icon. A tool tip shows which skin number it will be installed to. Attention: if a skin number in the herostat uses a Diamond Form number, a Diamond Form skin won't be installed.
   - For Human Torch's Flame On skins, click on the button with his icon. A tool tip shows which skin number it will be installed to. Attention: the number is just the skin number plus 10, which might conflict with another skin.
   - For other shapeshifter skins, click on the browse button `...` and enter a number for the target skin. Then, click 'OK' and browse for a skin. Note: Only skins with the character number can be installed this way. Other skins (e.g. NPC skins) have to be installed manually.
 - <img src="https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/899417cd-8c73-4af1-9208-c27c1ca80566" alt="OHSGUI-SCAC-SkinInstaller2" width="600">
