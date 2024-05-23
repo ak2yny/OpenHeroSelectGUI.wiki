@@ -84,7 +84,7 @@
 ## Options
 - If you start the GUI for the first time, you have to define the game's folder in the settings tab (gear icon on the bottom left).
   - If the first two fields are empty, use the browse button `...` next to the 'Game Installation Path' field.
-    - Browse for the start-up .exe that is in the game's installation folder (by default it's Xmen.exe for XML2 and Game.exe for MUA).
+    - Browse for the start-up .exe that is in the game's installation folder (by default it's XMen2.exe for XML2 and Game.exe for MUA).
     - The default installation folder is `C:\Program Files (x86)\Activision\Marvel - Ultimate Alliance`.
     - This will automatically fill the 'Game or Mod Path' field and set the correct .exe file for OHS.
   - Otherwise, use the browse button `...` next to the 'Game or Mod Path' field.
