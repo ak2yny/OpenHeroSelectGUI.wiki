@@ -87,10 +87,11 @@
     - Browse for the start-up .exe that is in the game's installation folder (by default it's XMen2.exe for XML2 and Game.exe for MUA).
     - The default installation folder is `C:\Program Files (x86)\Activision\Marvel - Ultimate Alliance`.
     - This will automatically fill the 'Game or Mod Path' field and set the correct .exe file for OHS.
-  - Otherwise, use the browse button `...` next to the 'Game or Mod Path' field.
-    - The folder is the same as above, but you don't select the .exe, but the installation folder directly.
-    - [MO2](https://www.modorganizer.org/) users will need to use this field and select an MO2 mod folder. Make sure that the selected folder has a data folder in it.
+  - If only the second field is empty, use the browse button `...` next to the 'Game or Mod Path' field.
+    - The folder is the same as above, but instead of selecting the .exe, you select the installation folder directly.
+    - [MO2](https://www.modorganizer.org/) users will need to use this field and select an MO2 mod folder (not the 'mods' folder, a folder inside it). Make sure that the selected folder has a 'data' folder in it.
     - This field is filled automatically, if you merged the GUI with an existing OHS.
+    - This field accepts any folder with a 'data' folder in it.
   - <img src="https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/78eaf753-8067-4fb8-95fe-6d47b904d154" alt="OHSGUI-SCAC-Options1" width="600">
 - MO2 users can optionally, use the browse button `...` next to the 'Game Installation Path' field, to select the .exe in a different location.
   - This can be the MO2 .exe.
