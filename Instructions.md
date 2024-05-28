@@ -83,19 +83,21 @@
 
 ## Options
 - If you start the GUI for the first time, you have to define the game's folder in the settings tab (gear icon on the bottom left).
-  - If the first two fields are empty, use the browse button `...` next to the 'Game Installation Path' field.
+  - The 'Game or Mod Path' field is filled automatically, if you merged the GUI with an existing OHS.
+  - Only the second field, 'Game or Mod Path' must be filled. Please check the warning to see if the path is correct.
+  - For the direct method, the 'Game Installation Path' field should be empty or identical to the 'Game or Mod Path' field.
+    - If the first two fields are empty, use the browse button `...` next to the 'Game Installation Path' field.
     - Browse for the start-up .exe that is in the game's installation folder (by default it's XMen2.exe for XML2 and Game.exe for MUA).
     - The default installation folder is `C:\Program Files (x86)\Activision\Marvel - Ultimate Alliance`.
     - This will automatically fill the 'Game or Mod Path' field and set the correct .exe file for OHS.
-  - If only the second field is empty, use the browse button `...` next to the 'Game or Mod Path' field.
-    - The folder is the same as above, but instead of selecting the .exe, you select the installation folder directly.
-    - [MO2](https://www.modorganizer.org/) users will need to use this field and select an MO2 mod folder (not the 'mods' folder, a folder inside it). Make sure that the selected folder has a 'data' folder in it.
-    - This field is filled automatically, if you merged the GUI with an existing OHS.
-    - This field accepts any folder with a 'data' folder in it.
+    - If only the second field is empty, use the browse button `...` next to the 'Game or Mod Path' field and browse for the game's installation folder (same folder as above with the start-up .exe, but select the folder instead).
   - <img src="https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/78eaf753-8067-4fb8-95fe-6d47b904d154" alt="OHSGUI-SCAC-Options1" width="600">
-- MO2 users can optionally, use the browse button `...` next to the 'Game Installation Path' field, to select the .exe in a different location.
-  - This can be the MO2 .exe.
-  - Optionally, paste an argument into the 'Arguments for MO2' field (expand by clicking on the 'Game Installation Path' card). For example, `"moshortcut://Marvel Ultimate Alliance:Marvel Ultimate Alliance Online Enabled"` will automatically start the instance with the name `Marvel Ultimate Alliance` through the executable with the name `Marvel Ultimate Alliance Online Enabled`. ![MO2exe](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/fafcbf71-c182-4a48-9531-54de202b4717)
+  - For the [MO2](https://www.modorganizer.org/) method, the 'Game Installation Path' field should be empty or point to Mod Organizer.
+    - Use the browse button `...` next to the 'Game or Mod Path' field and browse for an MO2 mod folder (not the 'mods' folder, a folder inside it). Make sure that the selected folder has a 'data' folder in it.
+    - Optionally, use the browse button `...` next to the 'Game Installation Path' field, to select the ModOrganizer.exe.
+    - Optionally, paste an argument into the 'Arguments for MO2' field (expand by clicking on the 'Game Installation Path' card). For example, `"moshortcut://Marvel Ultimate Alliance:Marvel Ultimate Alliance Online Enabled"` will automatically start the instance with the name `Marvel Ultimate Alliance` through the executable with the name `Marvel Ultimate Alliance Online Enabled`. ![MO2exe](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/fafcbf71-c182-4a48-9531-54de202b4717)
+    - This method works for other mod organizers or launchers (such as Ninja Ripper, or an emulator) as well.
+  - FYI: The 'Game or Mod Path' field accepts any folder with a 'data' folder in it.
 - Saved OHS settings will load automatically, if you merged the GUI with an existing OHS.
   - The rest of the settings are usually not important, but I recommend to leave most settings default or disabled.
   - You can enable to automatically start the game for example. This will apply when [OHS runs](#build-a-rosterherostat), but not for MO2 users.
