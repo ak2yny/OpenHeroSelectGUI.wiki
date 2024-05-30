@@ -110,6 +110,17 @@
   - Here you can also find a button to run the game through the UI (user interface). This button works regardless whether you are an MO2 user or not, as long as the settings are correct.
 
 
+### Managing Saves
+- On the settings page, there is an option to 'Free Saves'. This will enable a feature to give you a new set of saves and settings for each new roster.
+- Use this feature to safely work with your new roster and avoid saves incompatibilities, such as crashes, unexpected unlocks, etc.
+- Saves in MUA and XML2 are tied to the files, especially the herostat, but also other data files, that come with most mods. It's highly recommended to always use the feature (start with a fresh set of saves) every time you build a roster. However, once the game's set-up and no more mods are added to the game, it's possible to switch the roster and use old saves that were used with the same roster:
+  - _**Before**_ switching the roster, you can go to settings, click on the drop-down button on the 'Free Saves' card (expand) and click on '"Free Saves Now'.
+  - To give this a custom name (e.g. the same as the roster), click on 'Open Save Folder' and rename the newly created folder.
+  - After finishing the backup, you can switch to a new roster. Whenever you come back to the previous roster that you backed up the saves for, you can go to settings, click on the 'Free Saves' card (expand) and select the matching saves from the 'Restore' drop-down menu.
+  - This can work in many cases, as long as you don't change any mods, but saves in MUA are very sensible and you might end up with a corrupted or incompatible set of saves at some point. When you have issues, you can try deleting settings.dat from the 'Save' folder. If this doesn't work, you have to delete settings.dat again and start a new game.
+- Only do this, if you understand what I mean: Backed up save folders often include a copy of the herostat that was in the game or MO2 mod at the time when the backup was created. You can try to manually copy such a herostat back into the game or MO2 mod folder (replacing the existing one) and rename the save folders so that the folder you copied the herostat from is now called 'Save'.
+
+
 ***
 
 
