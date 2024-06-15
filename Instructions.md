@@ -33,6 +33,9 @@
   - 2: The **_selected characters_** list. Characters that the user selects are added here. Each game has check-boxes to select which characters should be unlocked from the start. Custom characters are not unlockable otherwise, unless a mod does that (e.g. Improved Unlockables Mod). In MUA, there is a drop-down box, where you can select a stage effect for each character. Be warned: Only two effects can be hidden in the `F12` character menu. There's a switch in MUA that enables more than two effects, but that shows all effects, except those on locations `03` and `24`.
   - 3: The **_game specific settings_**. Here are switches to enable unlocks, select the limit or layout, and buttons to unlock all characters or starting the game.
 - The remaining space in the MUA tab is taken by the layout and stage model preview, including clickable locations.
+  - Also included is a `Select Stage` button which opens a stage selector.
+  - The selected stage in this selector defines how many characters can be on the roster. However, if the roster hack isn't enabled, the chosen roster will be cut off at 27 characters, when running OHS. The roster hack can be enabled in the [settings tab](#settings).
+  - The roster in game might not match the selected characters, if the stage isn't in the game or mod files. Enable the `Update Stage` switch to automatically add the selected stage to the game or mod folder.
 - In the XML2 tab, this space is used for an additional part to edit skins, which can be hidden.
 
 
@@ -76,7 +79,7 @@
 
 
 ## Build a Roster/Herostat
-- If you start the GUI for the first time and if the OHS settings are missing, you have to define the game's folder in the [settings tab](#options).
+- If you start the GUI for the first time and if the OHS settings are missing, you have to define the game's folder in the [settings tab](#settings).
 - Click on `Run OHS` (or press `Ctrl` + `R`) to let OHS do its magic.
 - If there was an error, the GUI will open explorer and select the error.log.
   - If you don't know how to handle the error yourself, upload the .log to [MarvelMods on Discord](https://discord.com/channels/449510825385000960/449515176312569856).
@@ -85,7 +88,7 @@
 ***
 
 
-## Options
+## Settings
 - If you start the GUI for the first time, you have to define the game's folder in the settings tab (gear icon).
   - The 'Game or Mod Path' field is filled automatically, if you merged the GUI with an existing OHS.
   - If you haven't used OHS or the GUI before, the second field, 'Game or Mod Path' must be filled.
@@ -108,6 +111,8 @@
     - Optionally, paste an argument into the 'Arguments for MO2' field (expand by clicking on the 'Game Installation Path' card). For example, `"moshortcut://Marvel Ultimate Alliance:Marvel Ultimate Alliance Online Enabled"` will automatically start the instance with the name `Marvel Ultimate Alliance` through the executable with the name `Marvel Ultimate Alliance Online Enabled`. ![MO2exe](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/fafcbf71-c182-4a48-9531-54de202b4717)
     - This method works for other mod organizers or launchers (such as Ninja Ripper, or an emulator) as well.
   - For console modders and FYI: The 'Game or Mod Path' field accepts any folder with a 'data' folder in it.
+- Those who play the PC version of MUA from 2006, if they use a [roster hack](https://marvelmods.com/forum/index.php?topic=10774.0), they can enable the `Character Limit (Roster Hack)` option here.
+  - If the game installation path that you defined previously doesn't point to the game .exe, as it is the case when using mod organizers, a message will appear that the roster hack wasn't found. In this case, click on the browse button `...` below the roster hack option to browse for MUA's Game.exe in its installation folder.
 - Saved OHS settings will load automatically, if you merged the GUI with an existing OHS.
   - The rest of the settings are usually not important, but I recommend to leave most settings default or disabled.
   - You can enable to automatically start the game for example. This will apply when [OHS runs](#build-a-rosterherostat), but not for MO2 users.
@@ -152,7 +157,7 @@
 - This is a limited herostat editor, which lets you modify the [skin information](https://marvelmods.com/forum/index.php?msg=201703) of a character, with nearly no chance for errors, even if you don't know anything about modding.
 - The skin editor has the same **_available characters_** list as the other tabs.
 - To edit & install a skin:
-  - If it's not already filled, browse for a ['Game or Mod Path'](#options).
+  - If it's not already filled, browse for a ['Game or Mod Path'](#settings).
   1. Select a character from the **_available characters_** list. This will show the skin information for this character.
      - Change the skin details here, for example the skin name in the big fields (MUA only).
      - To remove a skin, click on the 'Delete' button or press the `Del` key. Warning: Steps can't be undone.
