@@ -32,10 +32,10 @@
   - 1: The **_available characters_** list. This is a list of all files that are in the game's herostat folder. For MUA, that's 'mua/xml' by default. The folder (xml) can be changed in the settings tab. This can also be an absolute path (e.g. 'D:\Games\MUA\Mods\Herostats').
   - 2: The **_selected characters_** list. Characters that the user selects are added here. Each game has check-boxes to select which characters should be unlocked from the start. Custom characters are not unlockable otherwise, unless a mod does that (e.g. Improved Unlockables Mod). In MUA, there is a drop-down box, where you can select a stage effect for each character. Be warned: Only two effects can be hidden in the `F12` character menu. There's a switch in MUA that enables more than two effects, but that shows all effects, except those on locations `03` and `24`.
   - 3: The **_game specific settings_**. Here are switches to enable unlocks, select the limit or layout, and buttons to unlock all characters or starting the game.
+    - The MUA tab includes a `Select Stage` button which opens a stage selector.
+    - MUA: The selected stage in this selector defines how many characters can be on the roster. However, if the roster hack isn't enabled, the chosen roster will be cut off at 27 characters, when running OHS. The roster hack can be enabled in the [settings tab](#settings).
+    - MUA: The roster in game might not match the selected characters, if the stage isn't in the game or mod files. Enable the `Update Stage` switch to automatically add the selected stage to the game or mod folder.
 - The remaining space in the MUA tab is taken by the layout and stage model preview, including clickable locations.
-  - Also included is a `Select Stage` button which opens a stage selector.
-  - The selected stage in this selector defines how many characters can be on the roster. However, if the roster hack isn't enabled, the chosen roster will be cut off at 27 characters, when running OHS. The roster hack can be enabled in the [settings tab](#settings).
-  - The roster in game might not match the selected characters, if the stage isn't in the game or mod files. Enable the `Update Stage` switch to automatically add the selected stage to the game or mod folder.
 - In the XML2 tab, this space is used for an additional part to edit skins, which can be hidden.
 
 
