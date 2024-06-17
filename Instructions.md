@@ -171,6 +171,8 @@
   3. Select a target platform, and click on the first browse button `Skin ...` to browse for a skin file.
      - This file will automatically be renamed and copied to the correct location.
      - Additionally, the skin installer will try to search and clone a package if necessary. MO2 users might not have access to packages and an information about potentially missing packages might show.
+       - MO2 users can copy the game's "packages" folder to the mod folder where they build the herostat to (Game or Mod Path). This helps the installer to find and clone packages.
+       - Any other packages can be added to this folder as well. The skin installer tries to search the game and mod folders, however, so this is only recommended if there are issues with a skin.
      - It's highly recommended to not change or add skin numbers. Instead, change skin names and the order only. This will replace skins on installation, which is the preferred method.
        - Skins installed with this method (replace) won't have issues with packages. A potential packages message can be ignored.
        - On the other hand, skins that were added or had their numbers changed, might cause issues in game, if a packages message appears.
