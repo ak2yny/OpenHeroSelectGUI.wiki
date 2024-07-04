@@ -158,16 +158,16 @@
 - The skin editor has the same **_available characters_** list as the other tabs.
 - To edit & install a skin:
   - If it's not already filled, browse for a ['Game or Mod Path'](#settings).
-  1. Select a character from the **_available characters_** list. This will show the skin information for this character.
+  1. Select a character from the **_available characters_** list. This will show the skin list for this character.
      - Change the skin details here, for example the skin name in the big fields (MUA only).
-     - To remove a skin, click on the 'Delete' button or press the `Del` key. Warning: Steps can't be undone.
+     - To remove a skin, click on the 'Delete' button or press the `Del` key. Warning: Steps can't be undone separately.
      - To add a skin, click on the ` + ` button on the bottom. If there's no ` + `, this means that no more skins can be added.
      - XML2 users can fill an empty field to add a new skin.
-     - The skin order can be changed by dragging and dropping skins (XML2 users may activate this in settings).
+     - The skin order can be changed by dragging and dropping skin list items (XML2 users may activate this in settings).
      - Changes aren't saved until the `Save` button's pressed.
      - To restore the last saved skin details, select the (same) character from the **_available characters_** list.
   2. Select a skin from the skin list. This will show the 'Skin Installer'.
-     - When (clicking) on a skin in the list, a 'Delete' tool tip may pop up), but unless you accidentally click on the 'Delete' button on the right, it is save to click.
+     - When (clicking) on a skin in the list, a 'Delete' tool tip may pop up, but unless you accidentally click on the 'Delete' button on the right, it is save to click.
   3. Select a target platform, and click on the first browse button `Skin ...` to browse for a skin file.
      - This file will automatically be renamed and copied to the correct location.
      - Additionally, the skin installer will try to search and clone a package if necessary. MO2 users might not have access to packages and an information about potentially missing packages might show.
@@ -190,7 +190,7 @@
 - To install swap skins for shape shifters:
   - If it isn't already selected, select the skin according to steps i. to iii. above and press on a browse button under 'Install swap skin:'.
   - For Emma Frost's Diamond Form, click on the button with her icon. A tool tip shows which skin number it will be installed to. Attention: if a skin number in the herostat uses a Diamond Form number, a Diamond Form skin won't be installed.
-  - For Human Torch's Flame On skins, click on the button with his icon. A tool tip shows which skin number it will be installed to. Attention: the number is just the skin number plus 10, which might conflict with another skin.
+  - For Human Torch's Flame On skins, click on the button with his icon. A tool tip shows which skin number it will be installed to. Attention: the number is just the skin number plus 10, which might conflict other skins.
   - For other shape shifter skins, click on the `Other ...` button and enter a number for the target skin. Then, click 'OK' and browse for a skin. Note: Only skins with the character number can be installed this way. Other skins (e.g. NPC skins) have to be installed manually.
 
 
