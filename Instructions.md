@@ -235,3 +235,19 @@
 - The team bonus settings are automatically saved when running OHS or closing the GUI. They are manually saved together with saving settings/rosters (shortcuts `S` or `Ctrl` + `S`).
 - Team bonuses are automatically copied to the game files when [OHS runs](#build-a-rosterherostat).
 
+
+***
+
+
+## Managing Stages for MUA
+- With the GUI, you can change and customize the CSS (Character Selection Stage).
+- Start by selecting a layout and compatible stage model by clicking on the `Select Stage` button (in the MUA tab).
+  - In the stage selection page, choose a layout on the left side. The layout defines where the mannequins will be placed on the CSS and how many characters can be added (up to 27 or 50 max. depending on whether or not the roster hack's installed).
+  - Choose a model on the right side. Note: Only [installed stages](#installation) are available.
+  - The selection is confirmed, if a model (preview image) is double-clicked, or if the check icon on the top-right is clicked.
+  - There are options to filter stages to only show stage models marked as favourites, a slider to change preview thumbnail sizes and a refresh button to reload stages from disk, do update any changes made there. There's also a cross button to cancel the selection and go back, using the previous stage.
+- Back in the MUA tab, there is an `Update Stage` switch to toggle copying the selected stage to the game. If off, the CSS in the game does not change. Toggle it on, to copy the selected stage when running OHS. If in doubt, leave this switch on, so the selected roster shows correctly in the game.
+- The CSS can optionally have mannequin effects on each location, with the GUI. Choose from available effects in the drop-down, which is found rightmost on each character in the **_selected characters_** list.
+  - Effects are tied to the stage and are affected by the `Update Stage` switch.
+  - Effects are not saved and will have to be configured again, each time the stage is updated. To keep the previous stage and effects, please toggle the `Update Stage` switch off. If you change a character location that has an effect, you have to toggle the `Update Stage` switch on and select the effect for each character that should have one.
+
