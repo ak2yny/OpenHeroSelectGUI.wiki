@@ -34,7 +34,7 @@
   - 3: The **_game specific settings_**. Here are switches to enable unlocks, select the limit or layout, and buttons to unlock all characters or starting the game.
     - The MUA tab includes a `Select Stage` button which opens a stage selector.
     - MUA: The selected stage in this selector defines how many characters can be on the roster. However, if the roster hack isn't enabled, the chosen roster will be cut off at 27 characters, when running OHS. The roster hack can be enabled in the [settings tab](#settings).
-    - MUA: The roster in game might not match the selected characters, if the stage isn't in the game or mod files. Enable the `Update Stage` switch to automatically add the selected stage to the game or mod folder.
+    - MUA: The roster in game might not match the selected characters, if the stage isn't in the game or mod files. Enable the 'Update Stage' switch to automatically add the selected stage to the game or mod folder.
 - The remaining space in the MUA tab is taken by the layout and stage model preview, including clickable locations.
 - In the XML2 tab, this space is used for an additional part to edit skins, which can be hidden.
 
@@ -69,7 +69,7 @@
   - In the MUA tab, you can also click on a character and then on a location.
   - Replace characters by dragging new characters onto an occupied location (MUA), or by removing one from the list (select and delete) and adding the new one.
 - Manually save the roster for later or [run OHS](#build-a-rosterherostat). Ways to save the roster:
-  - Automatically, when OHS runs or the GUI is closed normally.
+  - Automatically, when [OHS runs](#build-a-rosterherostat) or the GUI is closed normally.
   - Press `S` on the keyboard.
   - Click on the `Save` button.
   - Click on the `Save as...` button or press `Ctrl` + `S` to save the roster with a custom name. (Note: This roster must be saved and restored through an .ini file, the location doesn't matter).
@@ -246,8 +246,8 @@
   - Choose a model on the right side. Note: Only [installed stages](#installation) are available.
   - The selection is confirmed, if a model (preview image) is double-clicked, or if the check icon on the top-right is clicked.
   - There are options to filter stages to only show stage models marked as favourites, a slider to change preview thumbnail sizes and a refresh button to reload stages from disk, do update any changes made there. There's also a cross button to cancel the selection and go back, using the previous stage.
-- Back in the MUA tab, there is an `Update Stage` switch to toggle copying the selected stage to the game. If off, the CSS in the game does not change. Toggle it on, to copy the selected stage when running OHS. If in doubt, leave this switch on, so the selected roster shows correctly in the game.
+- Back in the MUA tab, there is an 'Update Stage' switch to toggle copying the selected stage to the game. If off, the CSS in the game does not change. Toggle it on, to copy the selected stage when [OHS runs](#build-a-rosterherostat). If in doubt, leave this switch on, so the selected roster shows correctly in the game.
 - The CSS can optionally have mannequin effects on each location, with the GUI. Choose from available effects in the drop-down, which is found rightmost on each character in the **_selected characters_** list.
-  - Effects are tied to the stage and are affected by the `Update Stage` switch.
-  - Effects are not saved and will have to be configured again, each time the stage is updated. To keep the previous stage and effects, please toggle the `Update Stage` switch off. If you change a character location that has an effect, you have to toggle the `Update Stage` switch on and select the effect for each character that should have one.
+  - Effects are tied to the stage and are affected by the 'Update Stage' switch.
+  - Effects are not saved and will have to be configured again, each time the stage is updated. To keep the previous stage and effects, please toggle the 'Update Stage' switch off. If you change a character location that has an effect, you have to toggle the 'Update Stage' switch on and select the effect for each character that should have one.
 
