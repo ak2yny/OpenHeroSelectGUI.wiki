@@ -15,9 +15,11 @@
 
     ![OpenHeroSelectGUI - Shortcut Properties 2023-08-01 4_38_19 PM](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/a6b75c78-146b-4aa0-8e92-9ec86f77204d)
 
-- Optionally, [add additional stage models](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/How%20to%20install.txt) for MUA:
-  - [Nuhverah's stages](https://marvelmods.com/forum/index.php?topic=11177) come ready for the GUI (just copy to the stages folder as instructed in the instructions text file) - [link 2023](https://www.mediafire.com/file/vtmd3961otytkwx/50R+Custom+Stages+by+nuhverah.rar/file)
-  - [Outsider's](https://marvelmods.com/forum/index.php?topic=11035) and [Emanuel(MUAXP)'s](https://marvelmods.com/forum/index.php?topic=11317) stage details are included, but not the models, to save space. Extract the stage models in folders to the `[OHS]/stages/.models` folder and use [TeamStageCollection2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/TeamStageCollection2OHSGUI.bat) or [SuperTeamStageMarvelMods2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/SuperTeamStageMarvelMods2OHSGUI.bat) respectively to automatically sort the files for the GUI. Emanuel(MUAXP)'s latest stages can be downloaded from the [source files](https://github.com/ak2yny/OpenHeroSelectGUI/tree/master/stages/.models/Super%20Team%20Stage%20Marvel%20Mods).
+### Optional: Install Stages
+- [Detailed instructions](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/How%20to%20install.txt) to install individual stage models for MUA.
+- [Nuhverah's stages](https://marvelmods.com/forum/index.php?topic=11177) come ready for the GUI (just copy to the stages folder as instructed in the instructions text file) - [link 2023](https://www.mediafire.com/file/vtmd3961otytkwx/50R+Custom+Stages+by+nuhverah.rar/file)
+- [Outsider's](https://marvelmods.com/forum/index.php?topic=11035) and [Emanuel(MUAXP)'s](https://marvelmods.com/forum/index.php?topic=11317) stage details are included, but not the models, to save space. Extract the stage models in folders to the `[OHS]/stages/.models` folder and use [TeamStageCollection2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/TeamStageCollection2OHSGUI.bat) or [SuperTeamStageMarvelMods2OHSGUI.bat](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/stages/.models/SuperTeamStageMarvelMods2OHSGUI.bat) respectively to automatically sort the files for the GUI.
+- All stage models are included in the [source files](https://github.com/ak2yny/OpenHeroSelectGUI/tree/master/stages/.models/Super%20Team%20Stage%20Marvel%20Mods) (readily installed), including additional ones, like Emanuel(MUAXP)'s latest stages.
 
 
 ***
@@ -243,7 +245,7 @@
 - With the GUI, you can change and customize the CSS (Character Selection Stage).
 - Start by selecting a layout and compatible stage model by clicking on the `Select Stage` button (in the MUA tab).
   - In the stage selection page, choose a layout on the left side. The layout defines where the mannequins will be placed on the CSS and how many characters can be added (up to 27 or 50 max. depending on whether or not the roster hack's installed).
-  - Choose a model on the right side. Note: Only [installed stages](#installation) are available.
+  - Choose a model on the right side. Note: Only [installed stages](#optional-install-stages) are available.
   - The selection is confirmed, if a model (preview image) is double-clicked, or if the check icon on the top-right is clicked.
   - There are options to filter stages to only show stage models marked as favourites, a slider to change preview thumbnail sizes and a refresh button to reload stages from disk, do update any changes made there. There's also a cross button to cancel the selection and go back, using the previous stage.
 - Back in the MUA tab, there is an 'Update Stage' switch to toggle copying the selected stage to the game. If off, the CSS in the game does not change. Toggle it on, to copy the selected stage when [OHS runs](#build-a-rosterherostat). If in doubt, leave this switch on, so the selected roster shows correctly in the game.
