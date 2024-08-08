@@ -232,7 +232,8 @@
 - To add a team member, drag and drop it from the **_selected characters_** list. A bonus must be selected first.
   - Only characters from the current roster can be added.
   - Previously added characters remain.
-- Team bonus limits are automatically controlled by the editor.
+  - The limit is 8 members per team.
+- Team bonus limits are automatically controlled by the editor (8 members, 32 teams).
 - A skin filter can be added. Note: MUA filters allow any number. If this number is not in the character's current herostat, the bonus won't apply (for this character).
 - The team bonus settings are automatically saved when running OHS or closing the GUI. They are manually saved together with saving settings/rosters (shortcuts `S` or `Ctrl` + `S`).
 - Team bonuses are automatically copied to the game files when [OHS runs](#build-a-rosterherostat).
