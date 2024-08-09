@@ -6,6 +6,7 @@
   - Optionally, the [latest version](https://github.com/TheRealPSV/OpenHeroSelect/releases/latest) of OHS can be [installed](https://youtu.be/WCxbEQo3Zhg?t=138) first. The GUI can also be used without OHS, but in order to be able to run OHS, they must be in the same folder.
   - If updating into the OHS folder, it should look like 
 [this](https://github.com/ak2yny/OpenHeroSelectGUI/assets/92672223/eacb0ee9-09dd-486e-ab76-5492d4080e29) (only OpenHeroSelect.exe and json2xmlb.exe are required, everything else is optional, incl. help_files folder, error.log, LICENCE.txt, Source Code.txt and OHSGUI folder).
+  - WARNING: If OHS (and the GUI) is in a location that needs elevated permission (such as program files), browse buttons `...` don't work. Move the game and programs to locations that don't need elevated/admin permissions to avoid this issue.
 - In this OHS folder, find OpenHeroSelectGUI with the [white S.H.I.E.L.D. icon](https://github.com/ak2yny/OpenHeroSelectGUI/blob/master/cs_source/Assets/SHIELD_Logo_GUI.png) and run it.
 - Optionally, [make a shortcut](https://youtu.be/wYHn-Uf9HWQ?t=177) to OHSGUI\OpenHeroSelectGUI.exe in the location of your choice (e.g. [Desktop](https://youtu.be/vh_sQAhG0Lk?t=67)).
   - For non-Desktop shortcuts, shift + right-click on the .exe and select 'Create shortcut'. The shortcut can then be moved anywhere (taskbar, start-menu, etc.).
