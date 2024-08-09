@@ -115,6 +115,8 @@
   - For console modders and FYI: The 'Game or Mod Path' field accepts any folder with a 'data' folder in it.
 - Those who play the PC version of MUA from 2006, if they use a [roster hack](https://marvelmods.com/forum/index.php?topic=10774.0), they can enable the `Character Limit (Roster Hack)` option here.
   - If the game installation path that you defined previously doesn't point to the game .exe, as it is the case when using mod organizers, a message will appear that the roster hack wasn't found. In this case, click on the browse button `...` below the roster hack option to browse for MUA's Game.exe in its installation folder.
+  - This only tells OHS to add max. 27 (original) or 50 (with roster hack) characters. The actual roster limit in the GUI is defined by the selected [stage layout](#managing-stages-for-mua).
+  - If you use a different version of MUA, you can enable the 50 limit and use a stage layout that doesn't surpass the versions' limit (e.g. the Steam's patched version's limit is 34 characters, the 360 GE version's limit is 34 or 35).
 - Saved OHS settings will load automatically, if you merged the GUI with an existing OHS.
   - The rest of the settings are usually not important, but I recommend to leave most settings default or disabled.
   - You can enable to automatically start the game for example. This will apply when [OHS runs](#build-a-rosterherostat), but not for MO2 users.
