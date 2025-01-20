@@ -1,5 +1,5 @@
 ## Installation
-- [Download](https://github.com/ak2yny/OpenHeroSelectGUI/releases/latest) the [GUI](https://github.com/ak2yny/OpenHeroSelectGUI/wiki).
+- [Download](https://github.com/ak2yny/OpenHeroSelectGUI/releases/latest) the [GUI](https://github.com/ak2yny/OpenHeroSelectGUI/wiki). (Recommended, because these instructions are always based on the latest version.)
 - To install, [run self extracting archive](https://youtu.be/JJwv1tZPaWY?t=120) OHSGUI.exe and enter/paste or browse for the path to the [OHS](https://github.com/ak2yny/OpenHeroSelectGUI/wiki) folder to update, or the path to a new, empty folder for a fresh installation.
   - OHS and the GUI are portable, which means that they can be moved (in their _entirety_) to a different location at any time. However, **_portable programs cannot be used from locations that are synchronized with OneDrive_**.
     - After moving (or copying) the folder with OHS and the GUI, you must make a new link or shortcut (as seen below _"Optionally, make a shortcut"_). Alternatively, you can install the GUI again into this new location, which will make a new link.
