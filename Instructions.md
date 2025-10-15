@@ -263,8 +263,8 @@
 
 
 ## Adding a Call Out for a Character Mod
-- For the call-out (x_voice) editor to work, an x_voice package is required. This can be any .zss (or .zsm, but should be x_voice.zss), as extracted by [ZSND](https://pypi.org/project/raven-formats/). The .json file and referenced files inside the .json file need to be in a folder called `x_voicePackage` inside the game's OHS folder, e.g. `[OHS]\mua\x_voicePackage`.
-- Because of the naming, I highly recommend to download the [x_voice package from MarvelMods.com](https://marvelmods.com/forum/index.php?topic=11070.0), and extract it to the `[OHS]\mua` folder.
+- For the call-out (x_voice) editor to work, an x_voice package is required. This can be any .zss (or .zsm, but should be x_voice.zss), as extracted by the first version of [ZSND](https://pypi.org/project/raven-formats/). The .json file and referenced files inside the .json file need to be in a folder called `x_voicePackage` inside the game's OHS folder, e.g. `[OHS]\mua\x_voicePackage`.
+- Because of the naming and old ZSND version, I highly recommend to download the [x_voice package from MarvelMods.com](https://marvelmods.com/forum/index.php?topic=11070.0), and extract it to the `[OHS]\mua` folder.
 - Open the "Callout" tab. This will automatically load the the x_voice package and filter the available characters to show which ones are missing from the package, i.e. don't have a call-out.
 - To add a call-out, select the character name on the left, and drag & drop it onto the list area on the right.
   - From the drop-down button, select if it should be the name call-out (`AN` for announce) or a menu goodbye motivation line (`BREAK`).
@@ -274,7 +274,7 @@
   - Type a name into the search field above the sounds list
   - Click on the "Characters" button to show all available characters, and select a character to show its call-out and break sounds.
 - To add a team call-out, click on the "Teams" tab button above the sounds search field to show the available teams. The process is similar to adding characters:
-  - Select a team on the left, and drag & drop it onto the list area on the right. (Type `TEAM` in the drop-down button is automatically filled and doesn't have to be changed.)
+  - Select a team on the left, and drag & drop it onto the list area on the right. (`TEAM` in the drop-down button is automatically filled and doesn't have to be changed.)
   - Click on the button next to the team internal name `-- Select a sound file --` and either drop a 16-bit .wav file onto the drop area, or select an existing sound from the drop-down button. Files can be listened to, to be sure it's the correct file, before clicking on `OK`.
 - To save the changes, click on the `Save` button.
 - To apply the sound to the game, click on the `Apply` button. Note: The sounds won't be heard in the game until this button is clicked (running OHS doesn't apply the sounds).
@@ -284,3 +284,11 @@
     - Load the .zss (automatically creates the sounds)
     - Click on `Save` to create the new x_voice.json
     - Note: This replaces existing x_voice.json (.zss files can't be merged with existing packages or other .zss files this way).
+- For console formats, VGMstream is required.
+  - Download the [CLI](https://en.wikipedia.org/wiki/Command-line_interface) version from GitHub: [Link](https://github.com/vgmstream/vgmstream/releases/latest/download/vgmstream-win.zip).
+  - Extract the content into a folder called `vgmstream` in the main OHS folder, next to the `stages` folder. The structure should look like this (on the example of the .exe): `[OHS]\vgmstream\vgmstream-cli.exe`.
+  - Notes:
+    - Console formats are mostly untested.
+    - A format can't be chosen, use other converters for that. (The format is defined, based on the loaded x_voice package.)
+    - The OHS GUI can convert to .wav (using vgmstream), but not to console formats. For PS systems, .vag is required (only mono), for Nintento systems, .dsp, and for Xbox 360, .xma. Conversion to .xboxadpcm (from .wav) is supported.
+    - The Remaster formats aren't supported at this time.
