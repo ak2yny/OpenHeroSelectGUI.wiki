@@ -1,3 +1,8 @@
+## MUA: I See only 25 Characters, Despite Enabling 50 in the Settings
+- The stage set-up in the MUA tab shows 25 locations only (the default).
+- Enabling more than 27 (50) characters in the settings doesn't change anything.
+- All you need is to [select a stage](https://github.com/ak2yny/OpenHeroSelectGUI/wiki/Instructions#managing-stages-for-mua) that holds more characters.
+
 ## MUA: Stage Is Blank
 - It looks like it's not possible to add characters to the roster.
 - To fix it, please look at the [installation instructions](https://github.com/ak2yny/OpenHeroSelectGUI/wiki/Instructions#installation) again, and re-install the GUI again, if necessary. Installing the GUI into the same directory will repair the installation.
