@@ -1,6 +1,6 @@
 ## MUA: I See only 25 Characters, Despite Enabling 50 in the Settings
 - The stage set-up in the MUA tab shows 25 locations only (the default).
-- Enabling more than 27 (50) characters in the settings doesn't change anything.
+- Enabling more than 27 (50) characters in the settings doesn't change that.
 - All you need is to [select a stage](https://github.com/ak2yny/OpenHeroSelectGUI/wiki/Instructions#managing-stages-for-mua) that holds more characters.
 
 ## MUA: Stage Is Blank
