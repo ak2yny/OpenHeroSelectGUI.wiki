@@ -249,7 +249,7 @@
 ## Managing Stages for MUA
 - With the GUI, you can change and customize the CSS (Character Selection Stage).
 - Start by selecting a layout and compatible stage model by clicking on the `Select Stage` button (in the MUA tab).
-  - In the stage selection page, choose a layout on the left side. The layout defines where the mannequins will be placed on the CSS and how many characters can be added (up to 27 or 50 max. depending on whether or not the roster hack's installed).
+  - In the stage selection page, choose a layout on the left side. The layout defines where the mannequins will be placed on the CSS and how many characters can be added (up to 27 or 50 max. depending on whether or not the roster hack's installed, as defined by the [settings](https://github.com/ak2yny/OpenHeroSelectGUI/wiki/Instructions#settings)).
   - Choose a model on the right side. Note: Only [installed stages](#optional-install-stages) are available.
   - The selection is confirmed, if a model (preview image) is double-clicked, or if the check icon on the top-right is clicked.
   - There are options to filter stages to only show stage models marked as favourites, a slider to change preview thumbnail sizes and a refresh button to reload stages from disk, do update any changes made there. There's also a cross button to cancel the selection and go back, using the previous stage.
