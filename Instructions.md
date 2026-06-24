@@ -292,3 +292,18 @@
     - A format can't be chosen, use other converters for that. (The format is defined, based on the loaded x_voice package.)
     - The OHS GUI can convert to .wav (using vgmstream), but not to console formats. For PS systems, .vag is required (only mono), for Nintento systems, .dsp, and for Xbox 360, .xma. Conversion to .xboxadpcm (from .wav) is supported.
     - The Remaster formats aren't supported at this time.
+
+
+***
+
+
+## Resolve Mannequin Clashes
+- Firstly, enable _"Notify Clashes"_ in the [settings tab](#settings).
+- Whenever a mannequin clash is present in the roster, it will now be shown with an info and the clashing character numbers will be marked.  <img width="352" height="313" alt="{60B8A22D-33F5-43A2-8573-BAFA00E578ED}" src="https://github.com/user-attachments/assets/99bb5121-c119-418e-bc86-0bba6975db60" />
+- To solve the clash, select one of the marked characters (the one you want to change, i.e. not the one you prefer to keep its number) and click on the _"Resolve Clashes"_ button.
+  - In the dialogue that appears, you can now choose a new number for the character. You will not be able to enter a number that will clash again, or that the game doesn't support, so don't worry. If the chosen number clashes again in a future roster, you will have to solve the clash again.
+  - After choosing a number, you might want to set, whether you want to pick a mod folder/directory or mod archive to solve alongside, so that the new character fully works. For this, click or tap on the toggle underneath the field with the number.
+  - Optionally (but recommended), you can now browse for the mod folder/directory or mod archive to renumber alongside the character in the GUI. If you use MO2, I recommend to pick the installed mod folder of the mod. You can find it by right-clicking on the mod inside the MO2 mod list. For example: If you resolve the clash of Black Panther with Raimi's Spider-Man, you would select Raimi's Spider-Man, because Black Panther doesn't have its own mod folder (or archive). Then, you right-click on the Raimi Spider-Man mod in the MO2 mod list, and select _"Open in Explorer"_. There, copy the address/path from the address bar (top of file explorer). Finally, after clicking on _"Browse for folder"_ in the GUI's renumber mod dialogue, paste that address in the bottom field and press enter (or click _"Select Folder"_).
+  - Now, click or tap on _"OK"_ to complete resolving the mannequin clash.
+- If you selected a mod folder/directory or mod archive, the GUI will automatically create a copy of that with the new number. If it was an MO2 mod folder, click on the refresh button in MO2 (or press `F5`) to have the new mod appear in the mod list. You might want to change the order of that new mod or even rename it. Make sure it's enabled, but you don't have to disable the original mod. If you don't use MO2, the copied mod directory or mod archive now has to be installed to the game files like any other mod.
+- The GUI will automatically add the new character to the **_selected characters_** in the place of the selected clashing character (which will be removed, but still be in the **_available characters_** list for other roster set-ups).
